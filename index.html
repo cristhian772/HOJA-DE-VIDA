@@ -1,0 +1,404 @@
+<html>
+<head>
+   <meta charset="UTF-8">
+   <title>Mi pagina web - Cristhian Salinas</title>
+   <style>
+      body {
+         font-family: Arial, Helvetica, sans-serif;
+         background-color: #f4fbfc;
+         color: #1b262c;
+         margin: 15px;
+         line-height: 1.5;
+      }
+
+      .contenedor {
+         width: 100%;
+         height: 180px;
+         margin: 6px 0;
+         padding: 8px;
+         display: flex;
+         flex-direction: row;
+         justify-content: space-around;
+         align-items: center;
+         flex-wrap: wrap;
+         border-radius: 6px;
+      }
+
+      .contenedor img {
+         max-width: 100%;
+         max-height: 100%;
+         object-fit: contain;
+      }
+
+      .color_fondo {
+         background-color: cyan;
+         color: black;
+         margin: 8px 0;
+         padding: 10px;
+         text-align: center;
+         font-weight: bold;
+         text-transform: uppercase;
+         border-radius: 6px;
+         box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+      }
+
+      h4.color_fondo {
+         font-size: 15px;
+         letter-spacing: 0.5px;
+      }
+
+      table {
+         width: 100%;
+         border-collapse: collapse;
+         background-color: #ffffff;
+         margin: 8px 0 12px 0;
+      }
+
+      th, td {
+         padding: 8px 10px;
+         text-align: left;
+      }
+
+      th {
+         background-color: #e0f7fa;
+      }
+
+      ul {
+         background-color: #ffffff;
+         padding: 12px 28px;
+         border-radius: 6px;
+         border: 1px solid #cfd8dc;
+         margin: 8px 0;
+      }
+
+      li {
+         margin-bottom: 6px;
+      }
+
+      input[type="text"], textarea {
+         width: 95%;
+         padding: 6px 8px;
+         border: 1px solid #90a4ae;
+         border-radius: 4px;
+         font-family: Arial, Helvetica, sans-serif;
+         font-size: 14px;
+         box-sizing: border-box;
+      }
+
+      input[type="text"]:focus, textarea:focus {
+         outline: 2px solid #00bcd4;
+         border-color: #00acc1;
+      }
+
+      .boton_nav {
+         display: inline-block;
+         background-color: #00acc1;
+         color: white;
+         padding: 10px 18px;
+         text-decoration: none;
+         border-radius: 6px;
+         font-weight: bold;
+         margin: 8px 0;
+      }
+
+      .boton_nav:hover {
+         background-color: #00838f;
+      }
+   </style>
+</head>
+<body>
+   <div class="color_fondo contenedor">
+      <img src="./imagenes/sonic hola.gif">
+   </div>
+
+   <p>Bienvenido a Diseño Web</p>
+   <p>Hola, soy <strong>Cristhian Salinas</strong>
+      <br> Estudio en el <strong>
+         <small>Universitario Japón</small>
+      </strong><br> también estudiaba en el colegio Santiago Apóstol<br> vivo en el cantón Puerto Quito<br> soltero y sin hijos
+   </p>
+
+   <div class="color_fondo contenedor">
+      <img src="./imagenes/sonic gif.gif">
+   </div>
+
+   <div>
+      <h4 class="color_fondo">ESTUDIOS</h4>
+      <table border>
+         <thead>
+            <tr>
+               <th>Institución</th>
+               <th>Dirección</th>
+               <th>Teléfono</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>Universitario Japón</td>
+               <td>29 de Mayo y Latacunga</td>
+               <td>0981876034</td>
+            </tr>
+            <tr>
+               <td>Colegio Santiago Apóstol</td>
+               <td>Cantón Puerto Quito</td>
+               <td>0981876034</td>
+            </tr>
+            <tr>
+               <td><input type="text" placeholder="Nueva institución"></td>
+               <td><input type="text" placeholder="Nueva dirección"></td>
+               <td><input type="text" placeholder="Nuevo teléfono"></td>
+            </tr>
+         </tbody>
+      </table>
+   </div>
+
+   <div>
+      <h4 class="color_fondo">EXPERIENCIA LABORAL</h4>
+      <table border>
+         <thead>
+            <tr>
+               <th>Empresa / Lugar</th>
+               <th>Cargo / Actividad</th>
+               <th>Periodo</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td><input type="text" placeholder="Empresa o lugar de trabajo"></td>
+               <td><input type="text" placeholder="Tu cargo o función"></td>
+               <td><input type="text" placeholder="2026 - Actualidad"></td>
+            </tr>
+         </tbody>
+      </table>
+      <div class="color_fondo">
+         <img src="./imagenes/sonic gif.gif" width="220">
+      </div>
+   </div>
+
+   <div>
+      <h4 class="color_fondo">HABILIDADES Y CONOCIMIENTOS</h4>
+      <ul>
+         <li>Diseño Web (HTML y CSS)</li>
+         <li>Herramientas informáticas</li>
+         <li>Responsabilidad y trabajo en equipo</li>
+         <li><input type="text" placeholder="Escribe otra habilidad..."></li>
+      </ul>
+      <textarea rows="2" cols="40" placeholder="Escribe aquí más habilidades o conocimientos..."></textarea>
+
+      </div>
+   </div>
+
+   <div>
+      <h4 class="color_fondo">REFERENCIAS PERSONALES</h4>
+      <table border>
+         <thead>
+            <tr>
+               <th>Nombre</th>
+               <th>Parentesco / Cargo</th>
+               <th>Teléfono</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td><input type="text" placeholder="Nombre de referencia"></td>
+               <td><input type="text" placeholder="Docente / Familiar / Amigo"></td>
+               <td><input type="text" placeholder="0999999999"></td>
+            </tr>
+         </tbody>
+      </table>
+      
+      </div>
+   </div>
+      </a>
+   </div>
+
+   </div>
+</body>
+</html>
+
+<html>
+<head>
+   <meta charset="UTF-8">
+   <title>Más sobre mí - Cristhian Salinas</title>
+   <style>
+      body {
+         font-family: Arial, Helvetica, sans-serif;
+         background-color: #f4fbfc;
+         color: #1b262c;
+         margin: 15px;
+         line-height: 1.5;
+      }
+
+      .contenedor {
+         width: 100%;
+         height: 180px;
+         margin: 6px 0;
+         padding: 8px;
+         display: flex;
+         flex-direction: row;
+         justify-content: space-around;
+         align-items: center;
+         flex-wrap: wrap;
+         border-radius: 6px;
+      }
+
+      .contenedor img {
+         max-width: 100%;
+         max-height: 100%;
+         object-fit: contain;
+      }
+
+      .color_fondo {
+         background-color: cyan;
+         color: black;
+         margin: 8px 0;
+         padding: 10px;
+         text-align: center;
+         font-weight: bold;
+         text-transform: uppercase;
+         border-radius: 6px;
+         box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+      }
+
+      h4.color_fondo {
+         font-size: 15px;
+         letter-spacing: 0.5px;
+      }
+
+      table {
+         width: 100%;
+         border-collapse: collapse;
+         background-color: #ffffff;
+         margin: 8px 0 12px 0;
+      }
+
+      th, td {
+         padding: 8px 10px;
+         text-align: left;
+      }
+
+      th {
+         background-color: #e0f7fa;
+      }
+
+      .caja_texto {
+         background-color: #ffffff;
+         padding: 12px;
+         border-radius: 6px;
+         border: 1px solid #cfd8dc;
+         margin: 8px 0;
+      }
+
+      input[type="text"], textarea {
+         width: 95%;
+         padding: 6px 8px;
+         border: 1px solid #90a4ae;
+         border-radius: 4px;
+         font-family: Arial, Helvetica, sans-serif;
+         font-size: 14px;
+         box-sizing: border-box;
+      }
+
+      input[type="text"]:focus, textarea:focus {
+         outline: 2px solid #00bcd4;
+         border-color: #00acc1;
+      }
+
+      .boton_nav {
+         display: inline-block;
+         background-color: #00acc1;
+         color: white;
+         padding: 10px 18px;
+         text-decoration: none;
+         border-radius: 6px;
+         font-weight: bold;
+         margin: 6px 0;
+      }
+
+      .boton_nav:hover {
+         background-color: #00838f;
+      }
+   </style>
+</head>
+<body>
+
+   <div class="color_fondo">
+      SOBRE MÍ, IDIOMAS Y RECOMENDACIONES
+   </div>
+
+   <div>
+      <h4 class="color_fondo">SOBRE MÍ</h4>
+      <div class="caja_texto">
+         <p>Soy <strong>Cristhian Salinas</strong>, estudiante de desarrollo y diseño web en el Universitario Japón, residente en el cantón Puerto Quito. Me caracterizo por ser responsable, persistente y con ganas de seguir aprendiendo.</p>
+         <textarea rows="3" placeholder="Escribe aquí una descripción adicional sobre ti, tus metas o intereses..."></textarea>
+      </div>
+      <div class="color_fondo">
+         <img src="./imagenes/sonic gif.gif" width="220">
+      </div>
+   </div>
+
+   <div>
+      <h4 class="color_fondo">IDIOMAS</h4>
+      <table border>
+         <thead>
+            <tr>
+               <th>Idioma</th>
+               <th>Nivel</th>
+               <th>Observación / Certificación</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>Español</td>
+               <td>Nativo</td>
+               <td>Lectura, escritura y conversación fluida</td>
+            </tr>
+            <tr>
+               <td><input type="text" placeholder="Ej. Inglés"></td>
+               <td><input type="text" placeholder="Ej. Básico / Intermedio"></td>
+               <td><input type="text" placeholder="Escribe aquí detalle o curso..."></td>
+            </tr>
+         </tbody>
+      </table>
+      
+      </div>
+   </div>
+
+   <div>
+      <h4 class="color_fondo">RECOMENDACIONES</h4>
+      <table border>
+         <thead>
+            <tr>
+               <th>Persona / Institución</th>
+               <th>Cargo / Relación</th>
+               <th>Comentario o Contacto</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td><input type="text" placeholder="Nombre de quien recomienda"></td>
+               <td><input type="text" placeholder="Docente / Jefe / Compañero"></td>
+               <td><input type="text" placeholder="Teléfono o nota de recomendación"></td>
+            </tr>
+            <tr>
+               <td><input type="text" placeholder="Nombre de quien recomienda"></td>
+               <td><input type="text" placeholder="Docente / Jefe / Compañero"></td>
+               <td><input type="text" placeholder="Teléfono o nota de recomendación"></td>
+            </tr>
+         </tbody>
+      </table>
+      
+      </div>
+   </div>
+
+   <div class="color_fondo">
+      Adiós 
+      <img src="./imagenes/sonic-x.gif" width="220">
+   </div>
+
+</body>
+</html>
+
+<div style="text-align: center; margin: 14px 0;">
+      <a href="index.html" class="boton_nav">← Regresar a Hoja de Vida Principal</a>
+   </div>
